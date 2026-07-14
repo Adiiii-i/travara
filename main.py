@@ -84,5 +84,12 @@ app.mount("/static", StaticFiles(directory="static"), name="static")
 
 
 @app.get("/")
-async def serve_index():
+async def serve_landing():
+    """Marketing landing page."""
+    return FileResponse("static/landing.html")
+
+
+@app.get("/app")
+async def serve_app():
+    """Trip composer tool."""
     return FileResponse("static/index.html")
