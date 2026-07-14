@@ -1,0 +1,15 @@
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://10.23.62.76:8501
+  External URL: http://223.184.149.159:8501
+
+  For better performance, install the Watchdog module:
+
+  $ xcode-select --install
+  $ pip install watchdog
+            
+/Users/aadipratapsingh/Documents/Travel-planner/venv/lib/python3.14/site-packages/openai/_compat.py:46: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.typing import get_args as get_args
+  Stopping...
