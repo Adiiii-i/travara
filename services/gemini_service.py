@@ -35,7 +35,7 @@ class GeminiService:
                 status_code=503
             )
             
-        logger.warning(f"Initializing Gemini with key starting with: {self.api_key[:15]}...")
+        logger.info("Initializing Gemini client")
         
         try:
             genai.configure(api_key=self.api_key)
